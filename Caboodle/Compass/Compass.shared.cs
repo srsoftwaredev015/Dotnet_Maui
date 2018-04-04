@@ -23,14 +23,38 @@ namespace Microsoft.Caboodle
                 return;
             }
 
-            PlatformStart(sensorSpeed);
             IsMonitoring = true;
+
+            UseSyncContext = sensorSpeed == SensorSpeed.Normal || sensorSpeed == SensorSpeed.Ui;
+            try
+            {
+                PlatformStart(sensorSpeed);
+            }
+            catch
+            {
+                IsMonitoring = false;
+                throw;
+            }
         }
 
         public static void Stop()
         {
-            PlatformStop();
+            if (!IsMonitoring)
+            {
+                return;
+            }
+
             IsMonitoring = false;
+
+            try
+            {
+                PlatformStop();
+            }
+            catch
+            {
+                IsMonitoring = true;
+                throw;
+            }
         }
 
         internal static void OnChanged(CompassData reading)
