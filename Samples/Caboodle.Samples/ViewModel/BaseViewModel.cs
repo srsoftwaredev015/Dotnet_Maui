@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Threading.Tasks;
 
-namespace Caboodle.Samples.ViewModel
+namespace Samples.ViewModel
 {
     public class BaseViewModel : ObservableObject
     {

@@ -1,8 +1,8 @@
 ﻿using System.Linq;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Connectivity_Tests
     {

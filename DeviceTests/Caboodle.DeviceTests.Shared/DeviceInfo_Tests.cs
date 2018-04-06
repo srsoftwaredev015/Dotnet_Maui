@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Threading.Tasks;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class DeviceInfo_Tests
     {
@@ -22,7 +22,7 @@ namespace Caboodle.DeviceTests
         [Fact]
         public void AppName_Is_Correct()
         {
-            Assert.Equal("Caboodle Tests", AppInfo.Name);
+            Assert.Equal("Tests", AppInfo.Name);
         }
 
         [Fact]
@@ -31,9 +31,9 @@ namespace Caboodle.DeviceTests
 #if WINDOWS_UWP
             Assert.Equal("ec0cc741-fd3e-485c-81be-68815c480690", AppInfo.PackageName);
 #elif __IOS__
-            Assert.Equal("com.xamarin.caboodle.devicetests", AppInfo.PackageName);
+            Assert.Equal("com.xamarin.DeviceTests", AppInfo.PackageName);
 #elif __ANDROID__
-            Assert.Equal("com.xamarin.caboodle.devicetests", AppInfo.PackageName);
+            Assert.Equal("com.xamarin.DeviceTests", AppInfo.PackageName);
 #else
             throw new PlatformNotSupportedException();
 #endif

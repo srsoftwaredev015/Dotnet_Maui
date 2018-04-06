@@ -1,9 +1,9 @@
 ﻿using System.Linq;
 using System.Threading.Tasks;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Geocoding_Tests
     {

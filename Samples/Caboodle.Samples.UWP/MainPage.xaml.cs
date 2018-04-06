@@ -1,4 +1,4 @@
-﻿namespace Caboodle.Samples.UWP
+﻿namespace Samples.UWP
 {
     public sealed partial class MainPage : Xamarin.Forms.Platform.UWP.WindowsPage
     {
@@ -6,7 +6,7 @@
         {
             InitializeComponent();
 
-            LoadApplication(new Caboodle.Samples.App());
+            LoadApplication(new Samples.App());
         }
     }
 }

@@ -1,6 +1,6 @@
-﻿using Microsoft.Caboodle;
+﻿using Xamarin.Essentials;
 
-namespace Caboodle.Samples.ViewModel
+namespace Samples.ViewModel
 {
     public class DeviceInfoViewModel : BaseViewModel
     {

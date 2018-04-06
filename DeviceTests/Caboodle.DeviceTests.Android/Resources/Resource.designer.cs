@@ -9,9 +9,9 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: global::Android.Runtime.ResourceDesignerAttribute("Caboodle.DeviceTests.Droid.Resource", IsApplication=true)]
+[assembly: global::Android.Runtime.ResourceDesignerAttribute("DeviceTests.Droid.Resource", IsApplication=true)]
 
-namespace Caboodle.DeviceTests.Droid
+namespace DeviceTests.Droid
 {
 	
 	
@@ -26,7 +26,7 @@ namespace Caboodle.DeviceTests.Droid
 		
 		public static void UpdateIdValues()
 		{
-			global::Xamarin.Forms.Platform.Android.Resource.Attribute.actionBarSize = global::Caboodle.DeviceTests.Droid.Resource.Attribute.actionBarSize;
+			global::Xamarin.Forms.Platform.Android.Resource.Attribute.actionBarSize = global::DeviceTests.Droid.Resource.Attribute.actionBarSize;
 		}
 		
 		public partial class Animation

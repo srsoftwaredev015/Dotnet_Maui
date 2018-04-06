@@ -9,7 +9,7 @@ using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Xunit.Runners.UI;
 
-namespace Caboodle.DeviceTests.UWP
+namespace DeviceTests.UWP
 {
     public sealed partial class App : RunnerApplication
     {

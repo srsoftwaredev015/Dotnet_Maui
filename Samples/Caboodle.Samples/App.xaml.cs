@@ -1,11 +1,11 @@
-﻿using Caboodle.Samples.View;
-using Microsoft.Caboodle;
+﻿using Samples.View;
+using Xamarin.Essentials;
 using Xamarin.Forms;
 using Xamarin.Forms.Xaml;
 
 [assembly: XamlCompilation(XamlCompilationOptions.Compile)]
 
-namespace Caboodle.Samples
+namespace Samples
 {
     public partial class App : Application
     {

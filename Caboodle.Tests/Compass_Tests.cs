@@ -1,8 +1,8 @@
 ﻿using System;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.Tests
+namespace Tests
 {
     public class Compass_Tests
     {

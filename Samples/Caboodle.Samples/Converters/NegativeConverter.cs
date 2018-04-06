@@ -2,7 +2,7 @@
 using System.Globalization;
 using Xamarin.Forms;
 
-namespace Caboodle.Samples.Converters
+namespace Samples.Converters
 {
     public class NegativeConverter : IValueConverter
     {

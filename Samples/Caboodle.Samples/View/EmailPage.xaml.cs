@@ -1,7 +1,7 @@
 ﻿using Xamarin.Forms;
 using Xamarin.Forms.Xaml;
 
-namespace Caboodle.Samples.View
+namespace Samples.View
 {
     public partial class EmailPage : ContentPage
     {

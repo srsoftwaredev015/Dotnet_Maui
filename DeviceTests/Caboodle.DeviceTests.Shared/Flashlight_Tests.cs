@@ -2,10 +2,10 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Threading.Tasks;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Flashlight_Tests
     {

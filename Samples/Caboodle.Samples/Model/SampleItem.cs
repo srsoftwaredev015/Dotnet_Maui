@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Caboodle.Samples.Model
+namespace Samples.Model
 {
     public class SampleItem
     {

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 
-namespace Caboodle.Samples.ViewModel
+namespace Samples.ViewModel
 {
     public class ObservableObject : INotifyPropertyChanged
     {

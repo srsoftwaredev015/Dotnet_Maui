@@ -1,7 +1,7 @@
-﻿using Microsoft.Caboodle;
+﻿using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class PhoneDialer_Tests
     {

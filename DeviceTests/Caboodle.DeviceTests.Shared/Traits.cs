@@ -1,10 +1,10 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
-using Microsoft.Caboodle;
-using RuntimeDeviceType = Microsoft.Caboodle.DeviceType;
+using Xamarin.Essentials;
+using RuntimeDeviceType = Xamarin.Essentials.DeviceType;
 using XUnitFilter = UnitTests.HeadlessRunner.Xunit.XUnitFilter;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     internal static class Traits
     {

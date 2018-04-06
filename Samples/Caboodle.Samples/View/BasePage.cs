@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Threading.Tasks;
-using Caboodle.Samples.ViewModel;
+using Samples.ViewModel;
 using Xamarin.Forms;
 
-namespace Caboodle.Samples.View
+namespace Samples.View
 {
     public class BasePage : ContentPage
     {

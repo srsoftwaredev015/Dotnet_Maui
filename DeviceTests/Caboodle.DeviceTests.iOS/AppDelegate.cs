@@ -5,7 +5,7 @@ using Foundation;
 using UIKit;
 using UnitTests.HeadlessRunner;
 
-namespace Caboodle.DeviceTests.iOS
+namespace DeviceTests.iOS
 {
     [Register(nameof(AppDelegate))]
     public partial class AppDelegate : Xunit.Runner.RunnerAppDelegate

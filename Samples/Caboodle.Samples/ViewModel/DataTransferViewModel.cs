@@ -2,10 +2,10 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Windows.Input;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xamarin.Forms;
 
-namespace Caboodle.Samples.ViewModel
+namespace Samples.ViewModel
 {
     class DataTransferViewModel : BaseViewModel
     {

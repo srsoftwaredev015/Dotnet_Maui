@@ -1,7 +1,7 @@
-﻿using Microsoft.Caboodle;
+﻿using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.Tests
+namespace Tests
 {
     public class Email_Tests
     {

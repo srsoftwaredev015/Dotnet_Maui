@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Threading.Tasks;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Utils
     {

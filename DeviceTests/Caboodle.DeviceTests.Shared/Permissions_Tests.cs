@@ -2,14 +2,14 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Threading.Tasks;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
 #if __ANDROID__
 [assembly: Android.App.UsesPermission(Android.Manifest.Permission.BatteryStats)]
 #endif
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Permissions_Tests
     {

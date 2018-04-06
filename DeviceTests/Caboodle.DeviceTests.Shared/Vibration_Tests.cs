@@ -1,8 +1,8 @@
 ﻿using System;
-using Microsoft.Caboodle;
+using Xamarin.Essentials;
 using Xunit;
 
-namespace Caboodle.DeviceTests
+namespace DeviceTests
 {
     public class Vibration_Tests
     {

@@ -1,6 +1,6 @@
 ﻿using UIKit;
 
-namespace Caboodle.DeviceTests.iOS
+namespace DeviceTests.iOS
 {
     public class Application
     {

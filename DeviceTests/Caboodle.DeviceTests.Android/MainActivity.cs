@@ -8,14 +8,14 @@ using Android.Runtime;
 using UnitTests.HeadlessRunner;
 using Xunit.Runners.UI;
 
-namespace Caboodle.DeviceTests.Droid
+namespace DeviceTests.Droid
 {
-    [Activity(Name="com.xamarin.caboodle.devicetests.MainActivity", Label = "@string/app_name", Icon = "@drawable/icon", Theme = "@style/MainTheme", MainLauncher = true, ConfigurationChanges = ConfigChanges.ScreenSize | ConfigChanges.Orientation)]
+    [Activity(Name="com.xamarin.DeviceTests.MainActivity", Label = "@string/app_name", Icon = "@drawable/icon", Theme = "@style/MainTheme", MainLauncher = true, ConfigurationChanges = ConfigChanges.ScreenSize | ConfigChanges.Orientation)]
     public class MainActivity : RunnerActivity
     {
         protected override void OnCreate(Bundle bundle)
         {
-            Microsoft.Caboodle.Platform.Init(this, bundle);
+            Xamarin.Essentials.Platform.Init(this, bundle);
 
             var hostIp = Intent.Extras?.GetString("HOST_IP", null);
             var hostPort = Intent.Extras?.GetInt("HOST_PORT", 10578) ?? 10578;
@@ -59,7 +59,7 @@ namespace Caboodle.DeviceTests.Droid
 
         public override void OnRequestPermissionsResult(int requestCode, string[] permissions, [GeneratedEnum] Permission[] grantResults)
         {
-            Microsoft.Caboodle.Platform.OnRequestPermissionsResult(requestCode, permissions, grantResults);
+            Xamarin.Essentials.Platform.OnRequestPermissionsResult(requestCode, permissions, grantResults);
 
             base.OnRequestPermissionsResult(requestCode, permissions, grantResults);
         }

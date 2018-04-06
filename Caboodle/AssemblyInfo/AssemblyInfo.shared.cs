@@ -1,6 +1,6 @@
 ﻿using System.Runtime.CompilerServices;
 
-[assembly: InternalsVisibleTo("Caboodle.Tests")]
-[assembly: InternalsVisibleTo("Caboodle.DeviceTests.Android")]
-[assembly: InternalsVisibleTo("Caboodle.DeviceTests.UWP")]
-[assembly: InternalsVisibleTo("CaboodleDeviceTestsiOS")]
+[assembly: InternalsVisibleTo("Tests")]
+[assembly: InternalsVisibleTo("DeviceTests.Android")]
+[assembly: InternalsVisibleTo("DeviceTests.UWP")]
+[assembly: InternalsVisibleTo("Xamarin.EssentialsDeviceTestsiOS")]

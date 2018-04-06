@@ -1,7 +1,7 @@
 ﻿using Foundation;
 using UIKit;
 
-namespace Caboodle.Samples.iOS
+namespace Samples.iOS
 {
     [Register(nameof(AppDelegate))]
     public partial class AppDelegate : Xamarin.Forms.Platform.iOS.FormsApplicationDelegate

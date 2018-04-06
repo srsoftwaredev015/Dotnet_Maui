@@ -1,8 +1,8 @@
 ﻿using System;
-using Caboodle.Samples.Model;
+using Samples.Model;
 using Xamarin.Forms;
 
-namespace Caboodle.Samples.View
+namespace Samples.View
 {
     public partial class HomePage : BasePage
     {

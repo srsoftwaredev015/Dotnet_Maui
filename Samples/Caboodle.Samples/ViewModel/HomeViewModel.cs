@@ -1,10 +1,10 @@
 ﻿using System.Collections.ObjectModel;
 using System.Linq;
-using Caboodle.Samples.Model;
-using Caboodle.Samples.View;
-using Microsoft.Caboodle;
+using Samples.Model;
+using Samples.View;
+using Xamarin.Essentials;
 
-namespace Caboodle.Samples.ViewModel
+namespace Samples.ViewModel
 {
     public class HomeViewModel : BaseViewModel
     {
@@ -50,12 +50,12 @@ namespace Caboodle.Samples.ViewModel
 
                 if (VersionTracking.IsFirstLaunchEver)
                 {
-                    DisplayAlert("Welcome to the Caboodle samples!");
+                    DisplayAlert("Welcome to the Samples!");
                 }
                 else if (VersionTracking.IsFirstLaunchForCurrentVersion)
                 {
                     var count = VersionTracking.VersionHistory.Count();
-                    DisplayAlert($"Welcome to the NEW Caboodle samples! You have tried {count} versions.");
+                    DisplayAlert($"Welcome to the NEW Samples! You have tried {count} versions.");
                 }
             }
         }
