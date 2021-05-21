@@ -1,10 +1,10 @@
 {
     "$schema": "http://json.schemastore.org/template",
     "author": "Microsoft",
-    "classifications": [ "MAUI", "Android", "iOS", "macOS", "Mac Catalyst" ],
+    "classifications": [ "MAUI", "Android", "iOS", "macOS", "Mac Catalyst", "WinUI" ],
     "identity": "Microsoft.Maui.SingleProject",
-    "name": ".NET MAUI (Multi-platform App UI) Application",
-    "description": "A project for creating a .NET MAUI application for iOS, Android, and Mac Catalyst",
+    "name": ".NET MAUI App",
+    "description": "A project for creating a .NET MAUI application for iOS, Android, Mac Catalyst, and WinUI",
     "shortName": "maui",
     "tags": {
       "language": "C#",
@@ -22,12 +22,6 @@
       "applicationId": {
         "type": "parameter",
         "description": "Overrides the $(ApplicationId) in the project",
-        "datatype": "string",
-        "replaces": "com.companyname.MauiApp1"
-      },
-      "mauiNuGetVersion": {
-        "type": "parameter",
-        "description": "Overrides the MAUI NuGet Version in the project",
         "datatype": "string",
         "replaces": "com.companyname.MauiApp1"
       }
