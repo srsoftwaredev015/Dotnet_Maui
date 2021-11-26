@@ -32,7 +32,7 @@
         </dict>
     </dict>
     <key>MinimumOSVersion</key>
-        <string>14.1</string>
+        <string>14.2</string>
     <key>UIDeviceFamily</key>
     <array>
         <integer>1</integer>
@@ -46,7 +46,7 @@
     <string>Main</string>
     <key>UIRequiredDeviceCapabilities</key>
     <array>
-        <string>armv7</string>
+        <string>arm64</string>
     </array>
     <key>UISupportedInterfaceOrientations</key>
     <array>
