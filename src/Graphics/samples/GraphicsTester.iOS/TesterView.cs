@@ -1,6 +1,6 @@
 using System;
 using Microsoft.Maui.Graphics;
-using Microsoft.Maui.Graphics.CoreGraphics;
+using Microsoft.Maui.Graphics.Platform;
 using CoreGraphics;
 using Foundation;
 using GraphicsTester.Scenarios;
@@ -10,17 +10,15 @@ namespace GraphicsTester.iOS
 {
 	public class TesterView : UIView
 	{
-		nfloat TableViewWidth = 250;
+		float TableViewWidth = 250;
 
 		readonly UITableView tableView;
-		readonly NativeGraphicsView graphicsView;
+		readonly PlatformGraphicsView graphicsView;
 		readonly TesterTableViewSource tableSource;
 
 		public TesterView(CGRect bounds) : base()
 		{
 			Frame = bounds;
-
-			GraphicsPlatform.Register(NativeGraphicsService.Instance);
 
 			tableSource = new TesterTableViewSource();
 
@@ -38,7 +36,7 @@ namespace GraphicsTester.iOS
 
 			AddSubview(tableView);
 
-			graphicsView = new NativeGraphicsView
+			graphicsView = new PlatformGraphicsView
 			{
 				Drawable = ScenarioList.Scenarios[0]
 			};
